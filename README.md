@@ -13,4 +13,4 @@ Open Source Code Camp web-dev slot #1. Open a 'slot-allocation' PR to claim main
 
 **Describe what you are building:**
 
-I plan to build a modern, responsive web application using React and TypeScript with reusable components, a clean user interface, and an open-source friendly structure that encourages collaboration.
+I plan to build a modern, responsive web application using React and TypeScript with reusable components, a clean user interface, and an open-source friendly structure that encourages collaboration. I also plan to extend this project to GitHub Mobile for iOS or Android.
