@@ -1,4 +1,5 @@
 # LinkSnap
+![LinkSnap thumbnail](https://res.cloudinary.com/w3xddy0q/image/upload/v1797526036/LinkSnap.png)
 
 A self-hosted, privacy-friendly URL shortener with click analytics — a free, open-source alternative to Bitly.
 
@@ -68,7 +69,7 @@ Open an issue describing what you want to work on before sending a pull request,
 
 - Maintainer: [@EPIC-555](https://github.com/EPIC-555)
 - Slot: Open Source Code Camp web-dev slot #1
-- Thumbnail: ![LinkSnap thumbnail]([LinkSnap.png](https://res.cloudinary.com/w3xddy0q/image/upload/v1797526036/LinkSnap.png)
+-Thumbnail: ![LinkSnap thumbnail]([LinkSnap.png](https://res.cloudinary.com/w3xddy0q/image/upload/v1797526036/LinkSnap.png)
 - Tech: Node.js, Express, MongoDB, TypeScript (React dashboard optional)
 
 ## License
