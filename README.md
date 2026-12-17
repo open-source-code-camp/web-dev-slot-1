@@ -68,7 +68,7 @@ Open an issue describing what you want to work on before sending a pull request,
 
 - Maintainer: [@EPIC-555](https://github.com/EPIC-555)
 - Slot: Open Source Code Camp web-dev slot #1
-- Thumbnail: https://raw.githubusercontent.com/EPIC-555/web-dev-slot-1/main/docs/thumbnail.png
+- Thumbnail: ![LinkSnap thumbnail](LinkSnap.png)
 - Tech: Node.js, Express, MongoDB, TypeScript (React dashboard optional)
 
 ## License
